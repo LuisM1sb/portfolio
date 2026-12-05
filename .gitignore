@@ -1,3 +1,25 @@
+# Dependencias y compilación
 node_modules/
 dist/
+npm-debug.log*
+
+# Variables y configuración local
 *.local
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Herramientas locales
+/.codex/
+/.claude/settings.local.json
+/.vercel/
+/.wrangler/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Originales de cámara en la raíz
+/IMG_*.jpg

@@ -15,6 +15,7 @@ npm-debug.log*
 /.claude/settings.local.json
 /.vercel/
 /.wrangler/
+/.cloudflare/
 
 # Archivos del sistema
 .DS_Store
